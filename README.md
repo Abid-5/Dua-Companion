@@ -1,5 +1,11 @@
 This is a Kotlin Multiplatform project targeting Android, iOS.
 
+## Screenshots
+
+| Home Dashboard | Dua Library | Reader Detail |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.webp" alt="Dua Companion Home" width="240" /> | <img src="docs/screenshots/library.webp" alt="Dua Companion Library" width="240" /> | <img src="docs/screenshots/detail.webp" alt="Dua Companion Reader" width="240" /> |
+
 * [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
   you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
 
